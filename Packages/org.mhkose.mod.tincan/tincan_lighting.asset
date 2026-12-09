@@ -237,7 +237,7 @@ MonoBehaviour:
     unbakedObjects: skyline:*
     emitters:
     - label: Ceiling lamp
-      objectPattern: decke:*
+      objectPattern: decke:L1|decke:L2|decke:L3|decke:L4|decke:L5|decke:L6|decke:L7|decke:L8|decke:L9|decke:L10|decke:L11|decke:L12|decke:L13|decke:L14
       materialPattern: "deckenlampe_leuchtmittel|deckenlampen_h\xF6rsaal_leuchtmittel|deckenlampen_h\xF6rsaal_leuchtmittel_gang"
       glow: 1
       glowColor: {r: 1, g: 0.95, b: 0.82, a: 1}

@@ -61,7 +61,7 @@ MonoBehaviour:
   damageTakenMultiplier: 1
   scaleMultiplier: 1
   verticalScale: 1
-  auraEffect: {fileID: 11400000, guid: 91842c7cfe0754d53babbfd18b309d7a, type: 2}
+  auraEffect: {fileID: 11400000, guid: 8136c024076b4b9587a64b1b42eb3cf5, type: 2}
   auraRadius: 1.75
   ploughsThrough: 1
   propKnockSpeed: 10
