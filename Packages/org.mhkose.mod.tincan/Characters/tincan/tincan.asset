@@ -59,6 +59,10 @@ MonoBehaviour:
     clip: {fileID: 4860439476665746748, guid: e266a00d252a54589a5fed8a645e04c7, type: 2}
     playback: 3
     speed: 0
+  - role: 24
+    clip: {fileID: 4860439476665746748, guid: e266a00d252a54589a5fed8a645e04c7, type: 2}
+    playback: 3
+    speed: 0
   - role: 4
     clip: {fileID: -2274606727909798144, guid: e266a00d252a54589a5fed8a645e04c7, type: 2}
     playback: 0
