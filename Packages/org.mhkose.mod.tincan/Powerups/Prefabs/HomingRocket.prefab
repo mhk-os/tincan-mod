@@ -71,6 +71,7 @@ MonoBehaviour:
     m_Bits: 4294967295
   hitEffect: {fileID: 11400000, guid: 97442d6a9f0f24fefb51da87c4550d7f, type: 2}
   hitRadius: 3.43
+  vanishOnImpact: 1
   propBlastRadius: 3.5
   propBlastSpeed: 12
   launchSound: {fileID: 0}
