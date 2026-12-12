@@ -66,6 +66,7 @@ MonoBehaviour:
   defaultFarClip: 1000
   defaultKart: {fileID: 0}
   characterKarts: []
+  characterWheelRoot: vehicle/Raeder_Ctrl
   characterScale: 0.6
   portraitPattern: ui/portraits/{0}.png
   previewPattern: 
