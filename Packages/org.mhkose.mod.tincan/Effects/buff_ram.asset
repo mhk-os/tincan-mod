@@ -65,6 +65,7 @@ MonoBehaviour:
   auraRadius: 1.75
   ploughsThrough: 1
   propKnockSpeed: 8
+  hazardBurst: {fileID: 6030721521503554282, guid: f8b584bcf79a24d759a5be9735575085, type: 3}
   attachedVfxPrefab: {fileID: 1613187675267845049, guid: 68400046ef47241fb9fa08433c180b41, type: 3}
   attachToVisual: 1
   attachMount: 1

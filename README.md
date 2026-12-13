@@ -16,7 +16,9 @@ The Self Guiding Missile always launches forwards, including while looking backw
 
 The Jamming Signal's wave covers its hit radius of 17.14 m. Its `Wave` is scaled ×10 and centred on the user's kart. A jammed kart glitches like a jammed TV picture (`glitchVisual` on `tincan.hit.jammed`) while its driver, playing the Dizzy animation, gets stars circling its head.
 
-The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). Karts it touches spin out for half a second (`tincan.hit.rammed`), and crates and other loose props fly out of its way.
+The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). A hit locks the other kart into a spin for 1.5 seconds (`tincan.hit.rammed`). Crates and other loose props fly out of the way.
+
+The Ram and Star also let you drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Its timing stays the same for other drivers. Ordinary walls still block you.
 
 Every race track has two special item boxes (the SDK's `SpecialItemBox`, `@special`), placed like the special boxes on the Moorhuhn Kart tracks: alone, at least 35 m from the random box rows, on drivable floor at the special box's own height above the ground, and never across the whole road. One sits in the middle of an alternative route (the scene's racing-path route named in brackets), so only drivers who take that way can grab it; the other sits on the main road about half a lap away, on the exit of a bend and to one side of the line, so taking it is a choice:
 
