@@ -16,7 +16,7 @@ The Self Guiding Missile always launches forwards, including while looking backw
 
 The Jamming Signal's wave covers its hit radius of 17.14 m. Its `Wave` is scaled ×10 and centred on the user's kart. A jammed kart glitches like a jammed TV picture (`glitchVisual` on `tincan.hit.jammed`) while its driver, playing the Dizzy animation, gets stars circling its head.
 
-The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). Karts it touches spin out for half a second (`tincan.hit.rammed`), and crates and other loose props fly out of its way.
+The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). A hit locks the other kart into a spin for 1.5 seconds (`tincan.hit.rammed`). Crates and other loose props fly out of the way.
 
 The Ram and Star also let you drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Its timing stays the same for other drivers. Ordinary walls still block you.
 
