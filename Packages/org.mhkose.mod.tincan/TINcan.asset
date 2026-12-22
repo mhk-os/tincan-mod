@@ -16,6 +16,7 @@ MonoBehaviour:
   title: TINcan Race
   author: Phenomedia (TINcan Race), MHK:OSE mod
   version: 
+  gameplayVersion: 2
   description: Adds content from TINcan Race.
   loadOrder: 100
   includes: []

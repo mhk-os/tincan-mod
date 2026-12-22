@@ -16,9 +16,9 @@ The Self Guiding Missile always launches forwards, including while looking backw
 
 The Jamming Signal's wave covers its hit radius of 17.14 m. Its `Wave` is scaled ×10 and centred on the user's kart. A jammed kart glitches like a jammed TV picture (`glitchVisual` on `tincan.hit.jammed`) while its driver, playing the Dizzy animation, gets stars circling its head.
 
-The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). A hit locks the other kart into a spin for 1.5 seconds (`tincan.hit.rammed`). Crates and other loose props fly out of the way.
+The Ram (`tincan.buff.ram`) speeds the kart up to 1.2 times its top speed, about 126 km/h at 150cc. It ploughs through karts and movable props (`ploughsThrough`). A hit knocks the other kart sideways and spins it for 1 second (`tincan.hit.rammed`). Crates and other loose props fly out of the way.
 
-The Ram and Star also let you drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Its timing stays the same for other drivers. Ordinary walls still block you.
+Racers can drive through a kart while it spins from a Ram or Star hit. The Ram and Star also let you drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Its timing stays the same for other drivers. Ordinary walls still block you.
 
 Every race track has two special item boxes (the SDK's `SpecialItemBox`, `@special`), placed like the special boxes on the Moorhuhn Kart tracks: alone, at least 35 m from the random box rows, on drivable floor at the special box's own height above the ground, and never across the whole road. One sits in the middle of an alternative route (the scene's racing-path route named in brackets), so only drivers who take that way can grab it; the other sits on the main road about half a lap away, on the exit of a bend and to one side of the line, so taking it is a choice:
 
@@ -38,7 +38,7 @@ A special box gives the driver's special powerup. Every TINcan driver has one, i
 | Ballboy | Beach Balls | Throws 30 beach balls all around him over 1.5 s. They bounce for 5 to 7 s and pop. A kart that touches one spins out and is thrown straight up (`tincan.hit.beachball`). They never hit Ballboy, and no kart's wheels ride on them. |
 | Bob | Drill | The kart rides a jackhammer for 3.5 s, hopping faster with a short leap at the start. Karts it touches are flattened for 1.5 s without a respawn (`tincan.hit.drilled`). |
 | Jet | Jets | 2 jet engines on the back give a 4 s boost like the Turbo Oil. |
-| Mario | Star | 8 s at the Ram's old top speed (1.35 times, about 142 km/h at 150cc) with the kart and driver flashing in rainbow colours. It ploughs through karts and props like the Ram, spinning them out for 1 s (`tincan.hit.starred`), and shields from hits. |
+| Mario | Star | For 4 s the kart and driver flash in rainbow colours. The Star shields Mario from hits and raises his top speed by 35% (about 142 km/h at 150cc). He ploughs through props and knocks other karts sideways into a 1 s spin (`tincan.hit.starred`). |
 | Rudy | Flamethrower | Spits fire ahead for 4 s. Karts within 9 m in a 40 degree cone ahead burn (`tincan.hit.burning`). At the end the flames die away. |
 | TINcan! | Mystery Can | Gives a random special of another driver of the race's packs, with the roulette, to use later. Online the server draws it. |
 | Viper | Phase | Dashes along the track at 150 km/h for 2 s, see-through, trailing lightning, sparks and 3 ghost copies of himself, turned to the road and through anything in the way. It stays on a shortcut it is already on but never takes one. Karts it passes are zapped (`tincan.hit.zapped`). |
