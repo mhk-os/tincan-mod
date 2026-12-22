@@ -25,6 +25,7 @@ MonoBehaviour:
   music: {fileID: 8300000, guid: f96aff64d07404d2ab32aaae7484a6e6, type: 3}
   musicVolume: 0.7
   previewImage: {fileID: 2800000, guid: 85ba2c20739e14d3f84912be09b18611, type: 3}
+  contentVersion: 2
   variant: 
   gravity: 0
   physics:

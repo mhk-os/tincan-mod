@@ -21,6 +21,7 @@ MonoBehaviour:
   overrides:
   - duration
   - steeringMultiplier
+  - fishtail
   - hostile
   - useCharacterAnimation
   - characterAnimation
@@ -33,6 +34,7 @@ MonoBehaviour:
   modifiersMinSpeed: 0
   steeringMultiplier: 0.7
   gripMultiplier: 0.25
+  fishtail: 1
   forwardImpulse: 0
   velocityRetain: 1
   velocityDamping: 0

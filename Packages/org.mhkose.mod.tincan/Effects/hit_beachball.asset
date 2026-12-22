@@ -19,10 +19,9 @@ MonoBehaviour:
   hidden: 0
   reaction: {fileID: 11400000, guid: c70bb9cfcbf5f43aaba65f494f27895f, type: 2}
   overrides:
-  - duration
   - upwardImpulse
   - velocityDamping
-  duration: 1.5
+  duration: 1
   durationFromAnimation: 0
   refreshOnReapply: 1
   exclusiveBuff: 0
@@ -42,8 +41,6 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 1.5
-  spinSeconds: 1.5
-  steadySpin: 0
   upwardImpulse: 7
   respawnOnEnd: 0
   respawnBackDistance: 15
